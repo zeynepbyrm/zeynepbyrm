@@ -1,16 +1,13 @@
-## Hi there 👋
+### Hi there, I'm Zeynep 👋
 
-<!--
-**zeynepbyrm/zeynepbyrm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Computer Engineering student currently learning and working with Python, C, and OpenCV, with a strong focus on building practical software and vision skills.
 
-Here are some ideas to get you started:
+#### 🛠️ What I'm Learning & Working With
+- **Programming Languages:** Python, C
+- **Computer Vision:** OpenCV
+- **Tools:** Git, GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🌱 Goals
+- Strengthening my foundations in Python and C programming.
+- Developing image processing projects using OpenCV.
+- Advancing my skills in computer vision and autonomous systems.
